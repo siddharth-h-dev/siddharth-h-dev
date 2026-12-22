@@ -1,16 +1,26 @@
-## Hi there 👋
+# Who am I exactly?
 
-<!--
-**siddharth-h-dev/siddharth-h-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello. I am Siddharth, a 16-year old high school student in Chennai, India.
 
-Here are some ideas to get you started:
+I build open-source networking and self-hosting software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current projects
+
+- [Firegate Alpha](https://github.com/siddharth-h-dev/firegate-alpha) - An alpine-linux based firewall OS built for homelabbers, built around [DTyF](https://github.com/siddharth-h-dev/dont-trust-your-firewall)
+
+## My other work
+
+- [DTyF Principle](https://github.com/siddharth-h-dev/dont-trust-your-firewall) - A networking principle I created. It emphasizes that a firewall WILL BE BREACHED and suggests measures to isolate it from the internal network.
+
+## My stack
+
+Go · Svelte
+
+## Flask Intranet (Homelab)
+
+- A collection of self-hosted services I run for my household's convenience
+- Currently has 2 nodes (The second runs only personal VMs).
+- Currently running OPNSense, OpenWRT (For traffic shaping specifically), SMB, Jellyfin, Nginx Proxy Manager and Vaultwarden.
+- No repo for now. Stay tuned.
+
+Also into competitive olympiads, self-studying new things and personal productivity systems.
