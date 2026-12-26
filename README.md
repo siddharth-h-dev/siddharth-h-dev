@@ -21,6 +21,6 @@ Go · Svelte
 - A collection of self-hosted services I run for my household's convenience
 - Currently has 2 nodes (The second runs only personal VMs).
 - Currently running OPNSense, OpenWRT (For traffic shaping specifically), SMB, Jellyfin, Nginx Proxy Manager and Vaultwarden.
-- No repo for now. Stay tuned.
+- See the [Public Repo](https://github.com/siddharth-h-dev/flask-intranet)
 
 Also into competitive olympiads, self-studying new things and personal productivity systems.
